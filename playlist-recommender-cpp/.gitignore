@@ -1,0 +1,6 @@
+playlist
+playlist.exe
+*.o
+*.out
+.vscode/
+.DS_Store
